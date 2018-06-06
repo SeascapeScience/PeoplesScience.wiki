@@ -28,10 +28,8 @@ National Weather Service Cooperative Observer Program
 * https://www.weather.gov/coop/ 
 * Have emailed about acquiring temp data
 
-Of Pools and People 
-* http://www.vernalpools.me/pools-and-municipalities/
-* researching vernal pools (landowner concerns, municipal planning, conservation activities) multiyear project in Maine
-* Have emailed about accessing VPMAP database that I'm hoping exists... 
+
+
 
 
 
