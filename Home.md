@@ -14,7 +14,6 @@ VitalSigns
 * have data on wood frog/spotted salamander/fairy shrimp which are indicator species
 * no data on vernal pools specifically
 
-
  Community Collaborative Rain, Hail & Snow Network
 * precipitation reports 1998-2018
 * https://www.cocorahs.org/ViewData/ListDailyPrecipReports.aspx
@@ -28,6 +27,11 @@ National Weather Service Cooperative Observer Program
 * over 11,000 volunteers in U.S. 
 * https://www.weather.gov/coop/ 
 * Have emailed about acquiring temp data
+
+Of Pools and People 
+* http://www.vernalpools.me/pools-and-municipalities/
+* researching vernal pools (landowner concerns, municipal planning, conservation activities) multiyear project in Maine
+* Have emailed about accessing VPMAP database that I'm hoping exists... 
 
 
 
