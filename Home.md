@@ -48,23 +48,10 @@ Southern Maine Volunteer Beach Profile Monitoring Program
 Interesting research being done about green crab parasite, "Spiny-headed worm" _acanthocephalan_ 
 * http://www.seagrant.umaine.edu/research/projects/dv/green-crab-parasite
 * reason why green crabs should not be used as lobster bait, b/c of possible infection
-* Infecting cod
+* Infecting cod, bald eagles
 * https://neosec.wordpress.com/tag/gulf-of-maine/ (2010 article on infection in cod)
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+Damariscotta River Association
+* Collect data on water quality at 7 points along river
+* Emailed about accessing data
 
