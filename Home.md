@@ -1,11 +1,5 @@
 **Citizen Science Data Resources**
 
-Relevant Data Needed
-* precipitation
-* evapotranspiration
-* temperature
-* indicator species (wood frogs/spotted salamander/blue spotted salamander/fairy shrimp)
-* vernal pools locations, etc. in Maine
 
 VitalSigns
 * Maine
@@ -33,6 +27,38 @@ Of Pools and People
 * researching vernal pools (landowner concerns, municipal planning, conservation activities) multiyear project in Maine
 * Have emailed about accessing VPMAP (Vernal Pool Mapping and Assessment Program) database that I'm hoping exists... 
 * Is not citizen science, but the VPMAP used citizen science to collect data
+
+Non-indigenous Aquatic Species (NAS) Program
+* https://nas.er.usgs.gov/queries/SpeciesList.aspx?group=&state=ME&Sortby=1
+* List of non-indigenous species, occurrences, distribution maps, species profiles for freshwater non-indigenous aquatic animal and plant species
+
+Science & Information management for the Gulf of Maine & its watershed found through Maine Volunteer Lake Monitoring Program (SO MUCH DATA!)
+* http://gulfofmaine.org/kb/2.0/search.html?search=quick&f_start_this_page=0&f_records_per_page=25&f_searchphrase=&f_documents_or_data=Data&f_records_per_page=25&submit=Search 
+* data on pH, color, conductivity, chlorophyll, phosphorus, secchi transparency, color, etc. 
+* Maine lakes
+* Contaminated sediments database for the gulf of Maine etc. 
+
+Southern Maine Volunteer Beach Profile Monitoring Program
+* 15 years of monthly data collections
+* measure changes in the contour of the monitored beach
+* Training is provided
+* "This data is submitted to an online database where it is first checked for accuracy, and then made available for use by researchers." 
+* Left a voicemail about accessing data
+
+Interesting research being done about green crab parasite, "Spiny-headed worm" _acanthocephalan_ 
+* http://www.seagrant.umaine.edu/research/projects/dv/green-crab-parasite
+* reason why green crabs should not be used as lobster bait, b/c of possible infection
+* Infecting cod
+* https://neosec.wordpress.com/tag/gulf-of-maine/ (2010 article on infection in cod)
+
+
+
+
+
+
+
+
+
 
 
 
