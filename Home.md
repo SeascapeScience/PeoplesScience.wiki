@@ -72,4 +72,4 @@ Millennium Development Goals Indicators Metadata
 
 Boothbay Region Land Trust
 * water quality monitoring with volunteers, collecting data from ten sites along the peninsula
-* I have downloaded the 2015-2017 water sampling raw data
+* I have downloaded the 2015-2017 water sampling raw data, basically excel spread sheet 
