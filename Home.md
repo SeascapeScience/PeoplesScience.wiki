@@ -69,9 +69,10 @@ Globe at Night
 
 Millennium Development Goals Indicators Metadata 
 * A lot of downloadable data options, a lot of social science
-* proportion of land area covered by forest http://mdgs.un.org/unsd/mdg/Metadata.aspx
-* proportion of species threatened with extinction http://mdgs.un.org/unsd/mdg/Metadata.aspx 
-
+* http://mdgs.un.org/unsd/mdg/Metadata.aspx
+* proportion of land area covered by forest 
+* proportion of species threatened with extinction
+ 
 Boothbay Region Land Trust
 * water quality monitoring with volunteers, collecting data from ten sites along the peninsula
 * I have downloaded the 2015-2017 water sampling raw data, basically excel spread sheet 
