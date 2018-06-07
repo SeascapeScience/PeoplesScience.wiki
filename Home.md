@@ -40,7 +40,7 @@ Science & Information management for the Gulf of Maine & its watershed found thr
 
 Southern Maine Volunteer Beach Profile Monitoring Program
 * 15 years of monthly data collections
-* measure changes in the contour of the monitored beach
+* measure changes in the contour of the monitored beaches
 * Training is provided
 * "This data is submitted to an online database where it is first checked for accuracy, and then made available for use by researchers." 
 * Left a voicemail about accessing data
@@ -55,3 +55,21 @@ Damariscotta River Association
 * Collect data on water quality at 7 points along river
 * Emailed about accessing data
 
+Invasive Mosquito Project
+* http://environmentlive.unep.org/citizen
+* data is in map
+
+Globe at Night
+* https://www.globeatnight.org
+* Citizen science problem to spread awareness of the problem of light pollution
+* Data spans from 2006-2018 https://www.globeatnight.org/maps.php
+* Data sets span in size from ~4,000 to ~15,000
+
+Millennium Development Goals Indicators Metadata 
+* A lot of downloadable data options, a lot of social science
+* proportion of land area covered by forest http://mdgs.un.org/unsd/mdg/Metadata.aspx
+* proportion of species threatened with extinction http://mdgs.un.org/unsd/mdg/Metadata.aspx 
+
+Boothbay Region Land Trust
+* water quality monitoring with volunteers, collecting data from ten sites along the peninsula
+* I have downloaded the 2015-2017 water sampling raw data
