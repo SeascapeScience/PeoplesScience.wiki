@@ -76,3 +76,24 @@ Millennium Development Goals Indicators Metadata
 Boothbay Region Land Trust
 * water quality monitoring with volunteers, collecting data from ten sites along the peninsula
 * I have downloaded the 2015-2017 water sampling raw data, basically excel spread sheet 
+
+Citclops
+* observatory for coast and optical monitoring
+* http://www.citclops.eu/search/welcome.php
+* downloadable data
+
+Global Biodiversity information Facility
+* https://www.gbif.org/dataset/search
+* involves citizen science datasets, has 39,000+ datasets
+
+Federal Student Loan Program Data
+* Not citizen science but I would be interested in looking at the trends of number and amount of loans in America
+* comparison to other countries would be interesting
+* https://catalog.data.gov/dataset/federal-student-loan-program-data
+
+Integrated Postsecondary Education Data System
+* Not citizen science again...
+*  students enrolled, degrees and other awards earned, dollars expended, and staff employed
+* https://catalog.data.gov/dataset/201314-integrated-postsecondary-education-data-system
+
+
