@@ -109,3 +109,9 @@ Journey North
 Phytoplankton Monitoring Network Data
 * used by DMR to try to anticipate PSP outbreaks in Maine
 * https://coastalscience.noaa.gov/data_reports/biological-chemical-and-physical-data-from-the-phytoplankton-monitoring-network-from-13-sep-2001-to-7-mar-2013-nodc-accession-0117942/
+
+
+Propublica datastore
+* VERY cool data on propublica about  Health, Criminal Justice, Education, Politics, Business, Transportation, Military, or Environment
+* https://www.propublica.org/datastore/
+
